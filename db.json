@@ -1,0 +1,816 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Admin User",
+      "email": "admin@bookstore.com",
+      "password": "$2a$10$8K1p/a0dL3.HNPqXCqbF3eX5YxL5YxL5YxL5YxL5YxL5YxL5YxL5Y",
+      "role": "admin",
+      "createdAt": "2024-01-01T00:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "name": "John Doe",
+      "email": "john@example.com",
+      "password": "$2a$10$8K1p/a0dL3.HNPqXCqbF3eX5YxL5YxL5YxL5YxL5YxL5YxL5YxL5Y",
+      "role": "user",
+      "createdAt": "2024-01-02T00:00:00.000Z"
+    },
+    {
+      "id": 3,
+      "name": "Jane Smith",
+      "email": "jane@example.com",
+      "password": "$2a$10$8K1p/a0dL3.HNPqXCqbF3eX5YxL5YxL5YxL5YxL5YxL5YxL5YxL5Y",
+      "role": "user",
+      "createdAt": "2024-01-03T00:00:00.000Z"
+    },
+    {
+      "name": "jenny",
+      "email": "jenny@gmail.com",
+      "password": "111111",
+      "role": "user",
+      "createdAt": "2025-12-17T06:50:08.020Z",
+      "id": 4
+    }
+  ],
+  "books": [
+    {
+      "id": 1,
+      "title": "The Great Gatsby",
+      "author": "F. Scott Fitzgerald",
+      "price": 12.99,
+      "genre": "Classic",
+      "stock": 25,
+      "isbn": "978-0-7432-7356-5",
+      "description": "A classic American novel set in the Jazz Age, exploring themes of wealth, love, and the American Dream.",
+      "imageUrl": "https://images.unsplash.com/photo-1544947950-fa07a98d237f?w=400",
+      "createdAt": "2024-01-01T00:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "title": "To Kill a Mockingbird",
+      "author": "Harper Lee",
+      "price": 14.99,
+      "genre": "Classic",
+      "stock": 30,
+      "isbn": "978-0-06-112008-4",
+      "description": "A gripping tale of racial injustice and childhood innocence in the American South.",
+      "imageUrl": "https://images.unsplash.com/photo-1512820790803-83ca734da794?w=400",
+      "createdAt": "2024-01-02T00:00:00.000Z"
+    },
+    {
+      "id": 3,
+      "title": "1984",
+      "author": "George Orwell",
+      "price": 13.99,
+      "genre": "Science Fiction",
+      "stock": 20,
+      "isbn": "978-0-452-28423-4",
+      "description": "A dystopian masterpiece about totalitarianism and surveillance.",
+      "imageUrl": "https://images.unsplash.com/photo-1495446815901-a7297e633e8d?w=400",
+      "createdAt": "2024-01-03T00:00:00.000Z"
+    },
+    {
+      "id": 4,
+      "title": "Pride and Prejudice",
+      "author": "Jane Austen",
+      "price": 11.99,
+      "genre": "Romance",
+      "stock": 35,
+      "isbn": "978-0-14-143951-8",
+      "description": "A timeless romance exploring themes of love, class, and society in Georgian England.",
+      "imageUrl": "https://images.unsplash.com/photo-1543002588-bfa74002ed7e?w=400",
+      "createdAt": "2024-01-04T00:00:00.000Z"
+    },
+    {
+      "id": 5,
+      "title": "The Hobbit",
+      "author": "J.R.R. Tolkien",
+      "price": 16.99,
+      "genre": "Fantasy",
+      "stock": 40,
+      "isbn": "978-0-547-92822-7",
+      "description": "An epic fantasy adventure following Bilbo Baggins on his unexpected journey.",
+      "imageUrl": "https://picsum.photos/seed/book30/400/600",
+      "createdAt": "2024-01-05T00:00:00.000Z"
+    },
+    {
+      "id": 6,
+      "title": "Harry Potter and the Philosopher's Stone",
+      "author": "J.K. Rowling",
+      "price": 15.99,
+      "genre": "Fantasy",
+      "stock": 50,
+      "isbn": "978-0-439-70818-8",
+      "description": "The magical story of a young wizard discovering his destiny.",
+      "imageUrl": "https://images.unsplash.com/photo-1516979187457-637abb4f9353?w=400",
+      "createdAt": "2024-01-06T00:00:00.000Z"
+    },
+    {
+      "id": 7,
+      "title": "The Catcher in the Rye",
+      "author": "J.D. Salinger",
+      "price": 13.5,
+      "genre": "Classic",
+      "stock": 22,
+      "isbn": "978-0-316-76948-0",
+      "description": "A story of teenage rebellion and alienation in 1950s New York.",
+      "imageUrl": "https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?w=400",
+      "createdAt": "2024-01-07T00:00:00.000Z"
+    },
+    {
+      "id": 8,
+      "title": "The Da Vinci Code",
+      "author": "Dan Brown",
+      "price": 14.5,
+      "genre": "Mystery",
+      "stock": 28,
+      "isbn": "978-0-307-47572-7",
+      "description": "A thrilling mystery combining art, history, and conspiracy.",
+      "imageUrl": "https://images.unsplash.com/photo-1541963463532-d68292c34b19?w=400",
+      "createdAt": "2024-01-08T00:00:00.000Z"
+    },
+    {
+      "id": 9,
+      "title": "The Time of Our Lives",
+      "author": "Amelia Hart",
+      "price": 10.99,
+      "genre": "Contemporary",
+      "stock": 45,
+      "isbn": "978-1-4028-9462-1",
+      "description": "A tender contemporary novel about family, choices, and second chances.",
+      "imageUrl": "https://picsum.photos/seed/book9/400/600",
+      "createdAt": "2024-01-09T00:00:00.000Z"
+    },
+    {
+      "id": 10,
+      "title": "Midnight Whispers",
+      "author": "Liam Crowe",
+      "price": 9.99,
+      "genre": "Horror",
+      "stock": 18,
+      "isbn": "978-1-4028-9462-2",
+      "description": "A chilling tale of a small town haunted by secrets that refuse to stay buried.",
+      "imageUrl": "https://picsum.photos/seed/book10/400/600",
+      "createdAt": "2024-01-10T00:00:00.000Z"
+    },
+    {
+      "id": 11,
+      "title": "Heartlines",
+      "author": "Sophia Lane",
+      "price": 12.5,
+      "genre": "Romance",
+      "stock": 32,
+      "isbn": "978-1-4028-9462-3",
+      "description": "An emotional romance about finding love in unexpected places and learning to heal.",
+      "imageUrl": "https://picsum.photos/seed/book11/400/600",
+      "createdAt": "2024-01-11T00:00:00.000Z"
+    },
+    {
+      "id": 12,
+      "title": "Silent Grid",
+      "author": "Noah Reed",
+      "price": 14.99,
+      "genre": "Thriller",
+      "stock": 20,
+      "isbn": "978-1-4028-9462-4",
+      "description": "A fast-paced techno-thriller where a programmer uncovers a corporate conspiracy.",
+      "imageUrl": "https://picsum.photos/seed/book12/400/600",
+      "createdAt": "2024-01-12T00:00:00.000Z"
+    },
+    {
+      "id": 13,
+      "title": "Beneath the Ashes",
+      "author": "Hannah Gray",
+      "price": 11.99,
+      "genre": "Historical Fiction",
+      "stock": 27,
+      "isbn": "978-1-4028-9462-5",
+      "description": "Set during a turbulent era, this novel explores courage, loss, and rebuilding lives.",
+      "imageUrl": "https://picsum.photos/seed/book13/400/600",
+      "createdAt": "2024-01-13T00:00:00.000Z"
+    },
+    {
+      "id": 14,
+      "title": "Starlit Oceans",
+      "author": "Ethan Vale",
+      "price": 13.49,
+      "genre": "Sci-Fi",
+      "stock": 24,
+      "isbn": "978-1-4028-9462-6",
+      "description": "A spacefaring adventure about explorers searching for a new home for humanity.",
+      "imageUrl": "https://picsum.photos/seed/book14/400/600",
+      "createdAt": "2024-01-14T00:00:00.000Z"
+    },
+    {
+      "id": 15,
+      "title": "Pages of Gold",
+      "author": "Isabelle March",
+      "price": 10.5,
+      "genre": "Poetry",
+      "stock": 40,
+      "isbn": "978-1-4028-9462-7",
+      "description": "A contemporary poetry collection exploring love, loss, and joy in small moments.",
+      "imageUrl": "https://picsum.photos/seed/book15/400/600",
+      "createdAt": "2024-01-15T00:00:00.000Z"
+    },
+    {
+      "id": 16,
+      "title": "The Forgotten Trail",
+      "author": "Oliver Shaw",
+      "price": 12.99,
+      "genre": "Adventure",
+      "stock": 30,
+      "isbn": "978-1-4028-9462-8",
+      "description": "An adventure across rugged landscapes where a team hunts for a lost relic.",
+      "imageUrl": "https://picsum.photos/seed/book16/400/600",
+      "createdAt": "2024-01-16T00:00:00.000Z"
+    },
+    {
+      "id": 17,
+      "title": "Shadows in the Attic",
+      "author": "Maya Black",
+      "price": 9.99,
+      "genre": "Mystery",
+      "stock": 26,
+      "isbn": "978-1-4028-9462-9",
+      "description": "A private investigator uncovers a web of deceit tied to a prominent family.",
+      "imageUrl": "https://picsum.photos/seed/book17/400/600",
+      "createdAt": "2024-01-17T00:00:00.000Z"
+    },
+    {
+      "id": 18,
+      "title": "Whispers of Winter",
+      "author": "Ella Winter",
+      "price": 8.99,
+      "genre": "Young Adult",
+      "stock": 34,
+      "isbn": "978-1-4028-9463-0",
+      "description": "A coming-of-age YA novel about friendship, first love, and finding your voice.",
+      "imageUrl": "https://picsum.photos/seed/book18/400/600",
+      "createdAt": "2024-01-18T00:00:00.000Z"
+    },
+    {
+      "id": 19,
+      "title": "The Little Library",
+      "author": "Grace Fields",
+      "price": 7.99,
+      "genre": "Children’s Books",
+      "stock": 60,
+      "isbn": "978-1-4028-9463-1",
+      "description": "A charming children's story celebrating imagination and the magic of books.",
+      "imageUrl": "https://picsum.photos/seed/book19/400/600",
+      "createdAt": "2024-01-19T00:00:00.000Z"
+    },
+    {
+      "id": 20,
+      "title": "Graphic Nights",
+      "author": "R. A. Torres",
+      "price": 14,
+      "genre": "Comics & Graphic Novels",
+      "stock": 20,
+      "isbn": "978-1-4028-9463-2",
+      "description": "A visually stunning graphic novel blending urban fantasy and noir elements.",
+      "imageUrl": "https://picsum.photos/seed/book20/400/600",
+      "createdAt": "2024-01-20T00:00:00.000Z"
+    },
+    {
+      "id": 21,
+      "title": "Echoes of Silence",
+      "author": "Daniel Frost",
+      "price": 11.99,
+      "genre": "Drama",
+      "stock": 18,
+      "isbn": "978-1-4028-9463-3",
+      "description": "A poignant drama about strained family ties and the search for reconciliation.",
+      "imageUrl": "https://picsum.photos/seed/book21/400/600",
+      "createdAt": "2024-01-21T00:00:00.000Z"
+    },
+    {
+      "id": 22,
+      "title": "Summer at the Lake",
+      "author": "Nina Brooks",
+      "price": 9.5,
+      "genre": "Contemporary",
+      "stock": 28,
+      "isbn": "978-1-4028-9463-4",
+      "description": "A warm contemporary tale about friendship and rediscovering hope during a summer away.",
+      "imageUrl": "https://picsum.photos/seed/book22/400/600",
+      "createdAt": "2024-01-22T00:00:00.000Z"
+    },
+    {
+      "id": 23,
+      "title": "The Night Reader",
+      "author": "K. R. Morgan",
+      "price": 13.99,
+      "genre": "Thriller",
+      "stock": 22,
+      "isbn": "978-1-4028-9463-5",
+      "description": "A psychological thriller that keeps you guessing until the final page.",
+      "imageUrl": "https://picsum.photos/seed/book23/400/600",
+      "createdAt": "2024-01-23T00:00:00.000Z"
+    },
+    {
+      "id": 24,
+      "title": "Fields of Memory",
+      "author": "Rosa Delgado",
+      "price": 12,
+      "genre": "Historical Fiction",
+      "stock": 21,
+      "isbn": "978-1-4028-9463-6",
+      "description": "A multi-generational story set against the backdrop of a nation's changing history.",
+      "imageUrl": "https://picsum.photos/seed/book24/400/600",
+      "createdAt": "2024-01-24T00:00:00.000Z"
+    },
+    {
+      "id": 25,
+      "title": "Beyond the Nebula",
+      "author": "Rhea Moon",
+      "price": 16.5,
+      "genre": "Sci-Fi",
+      "stock": 19,
+      "isbn": "978-1-4028-9463-7",
+      "description": "An imaginative science fiction saga exploring alien contact and human resilience.",
+      "imageUrl": "https://picsum.photos/seed/book25/400/600",
+      "createdAt": "2024-01-25T00:00:00.000Z"
+    },
+    {
+      "id": 26,
+      "title": "Love in the Time of Rain",
+      "author": "Ananya Roy",
+      "price": 10.99,
+      "genre": "Romance",
+      "stock": 33,
+      "isbn": "978-1-4028-9463-8",
+      "description": "A heartfelt love story set in a monsoon-soaked city with lyrical prose.",
+      "imageUrl": "https://picsum.photos/seed/book26/400/600",
+      "createdAt": "2024-01-26T00:00:00.000Z"
+    },
+    {
+      "id": 27,
+      "title": "The Hollow Road",
+      "author": "Gavin Price",
+      "price": 9.75,
+      "genre": "Horror",
+      "stock": 15,
+      "isbn": "978-1-4028-9463-9",
+      "description": "A haunting story of isolation when travelers vanish one by one along an empty road.",
+      "imageUrl": "https://picsum.photos/seed/book27/400/600",
+      "createdAt": "2024-01-27T00:00:00.000Z"
+    },
+    {
+      "id": 28,
+      "title": "The Cipher Key",
+      "author": "M. L. Harper",
+      "price": 14.99,
+      "genre": "Mystery",
+      "stock": 26,
+      "isbn": "978-1-4028-9464-0",
+      "description": "A clever puzzle-infused mystery where every clue reveals unexpected truths.",
+      "imageUrl": "https://picsum.photos/seed/book28/400/600",
+      "createdAt": "2024-01-28T00:00:00.000Z"
+    },
+    {
+      "id": 29,
+      "title": "Kingdom of Ashes",
+      "author": "Duncan Vale",
+      "price": 17.99,
+      "genre": "Fantasy",
+      "stock": 29,
+      "isbn": "978-1-4028-9464-1",
+      "description": "An immersive epic fantasy of rival houses, dragons, and a young heir's rise to power.",
+      "imageUrl": "https://picsum.photos/seed/book29/400/600",
+      "createdAt": "2024-01-29T00:00:00.000Z"
+    },
+    {
+      "id": 30,
+      "title": "City of Mirrors",
+      "author": "Priyanka Sen",
+      "price": 11.5,
+      "genre": "Contemporary",
+      "stock": 24,
+      "isbn": "978-1-4028-9464-2",
+      "description": "A reflective contemporary novel about identity, memory, and urban life.",
+      "imageUrl": "https://picsum.photos/seed/book30/400/600",
+      "createdAt": "2024-01-30T00:00:00.000Z"
+    },
+    {
+      "id": 31,
+      "title": "Brave New Signals",
+      "author": "T. E. Collins",
+      "price": 15.49,
+      "genre": "Sci-Fi",
+      "stock": 20,
+      "isbn": "978-1-4028-9464-3",
+      "description": "A near-future sci-fi exploring communication technology that changes society overnight.",
+      "imageUrl": "https://picsum.photos/seed/book31/400/600",
+      "createdAt": "2024-01-31T00:00:00.000Z"
+    },
+    {
+      "id": 32,
+      "title": "The Last Letter",
+      "author": "Maya Ellison",
+      "price": 12,
+      "genre": "Drama",
+      "stock": 22,
+      "isbn": "978-1-4028-9464-4",
+      "description": "A moving drama centered around a single letter that alters several lives.",
+      "imageUrl": "https://picsum.photos/seed/book32/400/600",
+      "createdAt": "2024-02-01T00:00:00.000Z"
+    },
+    {
+      "id": 33,
+      "title": "Forest of Light",
+      "author": "Caleb Rivers",
+      "price": 13.99,
+      "genre": "Adventure",
+      "stock": 31,
+      "isbn": "978-1-4028-9464-5",
+      "description": "An adventurous trek through ancient woods where myths come alive.",
+      "imageUrl": "https://picsum.photos/seed/book33/400/600",
+      "createdAt": "2024-02-02T00:00:00.000Z"
+    },
+    {
+      "id": 34,
+      "title": "Letters to Luna",
+      "author": "Rina Patel",
+      "price": 9.99,
+      "genre": "Young Adult",
+      "stock": 36,
+      "isbn": "978-1-4028-9464-6",
+      "description": "A YA romance told through letters and the mystery of a hidden past.",
+      "imageUrl": "https://picsum.photos/seed/book34/400/600",
+      "createdAt": "2024-02-03T00:00:00.000Z"
+    },
+    {
+      "id": 35,
+      "title": "Tiny Tales for Little Minds",
+      "author": "Olivia Green",
+      "price": 6.99,
+      "genre": "Children’s Books",
+      "stock": 80,
+      "isbn": "978-1-4028-9464-7",
+      "description": "Short, whimsical stories perfect for bedtime and early readers.",
+      "imageUrl": "https://picsum.photos/seed/book35/400/600",
+      "createdAt": "2024-02-04T00:00:00.000Z"
+    },
+    {
+      "id": 36,
+      "title": "Panel Breakers",
+      "author": "J. K. Morales",
+      "price": 15.99,
+      "genre": "Comics & Graphic Novels",
+      "stock": 18,
+      "isbn": "978-1-4028-9464-8",
+      "description": "An action-packed graphic novel with striking artwork and a brave cast.",
+      "imageUrl": "https://picsum.photos/seed/book36/400/600",
+      "createdAt": "2024-02-05T00:00:00.000Z"
+    },
+    {
+      "id": 37,
+      "title": "River Song",
+      "author": "Leah Carter",
+      "price": 11.49,
+      "genre": "Poetry",
+      "stock": 28,
+      "isbn": "978-1-4028-9464-9",
+      "description": "A gentle poetry collection reflecting on nature, time, and fleeting love.",
+      "imageUrl": "https://picsum.photos/seed/book37/400/600",
+      "createdAt": "2024-02-06T00:00:00.000Z"
+    },
+    {
+      "id": 38,
+      "title": "The Crown of Leaves",
+      "author": "Elias Hartman",
+      "price": 16.99,
+      "genre": "Fantasy",
+      "stock": 27,
+      "isbn": "978-1-4028-9465-0",
+      "description": "A richly imagined fantasy about a hidden kingdom and a peasant-turned-hero.",
+      "imageUrl": "https://picsum.photos/seed/book38/400/600",
+      "createdAt": "2024-02-07T00:00:00.000Z"
+    },
+    {
+      "id": 39,
+      "title": "Secrets of the Orchard",
+      "author": "Farah Qureshi",
+      "price": 10.99,
+      "genre": "Mystery",
+      "stock": 23,
+      "isbn": "978-1-4028-9465-1",
+      "description": "A cozy mystery where an orchard's past holds the key to its present troubles.",
+      "imageUrl": "https://picsum.photos/seed/book39/400/600",
+      "createdAt": "2024-02-08T00:00:00.000Z"
+    },
+    {
+      "id": 40,
+      "title": "Broken Compass",
+      "author": "Victor Hale",
+      "price": 14.99,
+      "genre": "Adventure",
+      "stock": 20,
+      "isbn": "978-1-4028-9465-2",
+      "description": "A survival adventure at sea where a crew must trust each other to survive.",
+      "imageUrl": "https://picsum.photos/seed/book40/400/600",
+      "createdAt": "2024-02-09T00:00:00.000Z"
+    },
+    {
+      "id": 41,
+      "title": "A Pocket of Stardust",
+      "author": "Nora Larkin",
+      "price": 12.99,
+      "genre": "Romance",
+      "stock": 30,
+      "isbn": "978-1-4028-9465-3",
+      "description": "A sweet romance about chance meetings, second chances, and quiet courage.",
+      "imageUrl": "https://picsum.photos/seed/book41/400/600",
+      "createdAt": "2024-02-10T00:00:00.000Z"
+    },
+    {
+      "id": 42,
+      "title": "The Whispering House",
+      "author": "Colin Marsh",
+      "price": 9.49,
+      "genre": "Horror",
+      "stock": 16,
+      "isbn": "978-1-4028-9465-4",
+      "description": "An eerie, slow-burn horror novel about a house with a memory of its own.",
+      "imageUrl": "https://picsum.photos/seed/book42/400/600",
+      "createdAt": "2024-02-11T00:00:00.000Z"
+    },
+    {
+      "id": 43,
+      "title": "The Reluctant Detective",
+      "author": "Harper Nolan",
+      "price": 13.99,
+      "genre": "Mystery",
+      "stock": 25,
+      "isbn": "978-1-4028-9465-5",
+      "description": "A charming mystery with an unlikely sleuth and clever twists.",
+      "imageUrl": "https://picsum.photos/seed/book43/400/600",
+      "createdAt": "2024-02-12T00:00:00.000Z"
+    },
+    {
+      "id": 44,
+      "title": "Voyage of the Ember",
+      "author": "Soren Blake",
+      "price": 17.5,
+      "genre": "Fantasy",
+      "stock": 22,
+      "isbn": "978-1-4028-9465-6",
+      "description": "High fantasy filled with elemental magic, sea voyages, and ancient prophecies.",
+      "imageUrl": "https://picsum.photos/seed/book44/400/600",
+      "createdAt": "2024-02-13T00:00:00.000Z"
+    },
+    {
+      "id": 45,
+      "title": "Wired Cities",
+      "author": "A. K. Roy",
+      "price": 15.99,
+      "genre": "Sci-Fi",
+      "stock": 18,
+      "isbn": "978-1-4028-9465-7",
+      "description": "A cyberpunk thriller exploring inequality and digital resistance in a neon metropolis.",
+      "imageUrl": "https://picsum.photos/seed/book45/400/600",
+      "createdAt": "2024-02-14T00:00:00.000Z"
+    },
+    {
+      "id": 46,
+      "title": "Pages & Pavements",
+      "author": "Lila Chawla",
+      "price": 11,
+      "genre": "Contemporary",
+      "stock": 26,
+      "isbn": "978-1-4028-9465-8",
+      "description": "An intimate portrait of city life, bookshops, and the people who run them.",
+      "imageUrl": "https://picsum.photos/seed/book46/400/600",
+      "createdAt": "2024-02-15T00:00:00.000Z"
+    },
+    {
+      "id": 47,
+      "title": "Theatre of Small Things",
+      "author": "R. D. Collins",
+      "price": 12.5,
+      "genre": "Drama",
+      "stock": 19,
+      "isbn": "978-1-4028-9465-9",
+      "description": "A collection of contemporary short plays focused on ordinary people and sudden revelations.",
+      "imageUrl": "https://picsum.photos/seed/book47/400/600",
+      "createdAt": "2024-02-16T00:00:00.000Z"
+    },
+    {
+      "id": 48,
+      "title": "Rise of the Navigator",
+      "author": "Jonas Pierce",
+      "price": 13.99,
+      "genre": "Adventure",
+      "stock": 23,
+      "isbn": "978-1-4028-9466-0",
+      "description": "A globe-trotting adventure with maps, maritime riddles, and hidden islands.",
+      "imageUrl": "https://picsum.photos/seed/book48/400/600",
+      "createdAt": "2024-02-17T00:00:00.000Z"
+    },
+    {
+      "id": 49,
+      "title": "Voices on the Wind",
+      "author": "Sana Iqbal",
+      "price": 10.99,
+      "genre": "Poetry",
+      "stock": 29,
+      "isbn": "978-1-4028-9466-1",
+      "description": "A resonant poetry collection blending personal memory with social moments.",
+      "imageUrl": "https://picsum.photos/seed/book49/400/600",
+      "createdAt": "2024-02-18T00:00:00.000Z"
+    },
+    {
+      "id": 50,
+      "title": "Next Chapter",
+      "author": "Marcus Lane",
+      "price": 14.25,
+      "genre": "Young Adult",
+      "stock": 33,
+      "isbn": "978-1-4028-9466-2",
+      "description": "A YA novel about transition, friendship, and the courage it takes to begin again.",
+      "imageUrl": "https://picsum.photos/seed/book50/400/600",
+      "createdAt": "2024-02-19T00:00:00.000Z"
+    }
+  ],
+  "orders": [
+    {
+      "id": 1,
+      "userId": 2,
+      "userName": "John Doe",
+      "userEmail": "john@example.com",
+      "items": [
+        {
+          "bookId": 1,
+          "title": "The Great Gatsby",
+          "price": 12.99,
+          "quantity": 2
+        },
+        {
+          "bookId": 3,
+          "title": "1984",
+          "price": 13.99,
+          "quantity": 1
+        }
+      ],
+      "totalPrice": 39.97,
+      "status": "delivered",
+      "paymentStatus": "paid",
+      "shippingAddress": {
+        "street": "123 Main St",
+        "city": "New York",
+        "state": "NY",
+        "zipCode": "10001",
+        "country": "USA"
+      },
+      "createdAt": "2024-02-01T10:30:00.000Z",
+      "updatedAt": "2024-02-05T14:20:00.000Z"
+    },
+    {
+      "id": 2,
+      "userId": 3,
+      "userName": "Jane Smith",
+      "userEmail": "jane@example.com",
+      "items": [
+        {
+          "bookId": 3,
+          "title": "The Hobbit",
+          "price": 16.99,
+          "quantity": 1
+        }
+      ],
+      "totalPrice": 16.99,
+      "status": "shipped",
+      "paymentStatus": "paid",
+      "shippingAddress": {
+        "street": "456 Oak Ave",
+        "city": "Los Angeles",
+        "state": "CA",
+        "zipCode": "90001",
+        "country": "USA"
+      },
+      "createdAt": "2024-02-10T15:45:00.000Z",
+      "updatedAt": "2024-02-12T09:30:00.000Z"
+    },
+    {
+      "id": 3,
+      "userId": 2,
+      "userName": "John Doe",
+      "userEmail": "john@example.com",
+      "items": [
+        {
+          "bookId": 3,
+          "title": "Harry Potter and the Philosopher's Stone",
+          "price": 15.99,
+          "quantity": 3
+        },
+        {
+          "bookId": 3,
+          "title": "Pride and Prejudice",
+          "price": 11.99,
+          "quantity": 1
+        }
+      ],
+      "totalPrice": 59.96,
+      "status": "processing",
+      "paymentStatus": "paid",
+      "shippingAddress": {
+        "street": "123 Main St",
+        "city": "New York",
+        "state": "NY",
+        "zipCode": "10001",
+        "country": "USA"
+      },
+      "createdAt": "2024-02-15T11:20:00.000Z",
+      "updatedAt": "2024-02-15T11:20:00.000Z"
+    },
+    {
+      "id": 4,
+      "userId": 3,
+      "userName": "Jane Smith",
+      "userEmail": "jane@example.com",
+      "items": [
+        {
+          "bookId": 2,
+          "title": "To Kill a Mockingbird",
+          "price": 14.99,
+          "quantity": 1
+        },
+        {
+          "bookId": 3,
+          "title": "The Catcher in the Rye",
+          "price": 13.5,
+          "quantity": 2
+        }
+      ],
+      "totalPrice": 41.99,
+      "status": "delivered",
+      "paymentStatus": "pending",
+      "shippingAddress": {
+        "street": "456 Oak Ave",
+        "city": "Los Angeles",
+        "state": "CA",
+        "zipCode": "90001",
+        "country": "USA"
+      },
+      "createdAt": "2024-02-18T16:00:00.000Z",
+      "updatedAt": "2024-02-18T16:00:00.000Z"
+    },
+    {
+      "userId": 3,
+      "userName": "Jane Smith",
+      "userEmail": "jane@example.com",
+      "items": [
+        {
+          "bookId": 8,
+          "title": "The Da Vinci Code",
+          "price": 14.5,
+          "quantity": 1
+        }
+      ],
+      "totalPrice": 14.5,
+      "status": "processing",
+      "paymentStatus": "paid",
+      "createdAt": "2025-12-16T14:02:06.687Z",
+      "id": 5
+    },
+    {
+      "userId": 3,
+      "userName": "Jane Smith",
+      "userEmail": "jane@example.com",
+      "items": [
+        {
+          "bookId": 6,
+          "title": "Harry Potter and the Philosopher's Stone",
+          "price": 15.99,
+          "quantity": 1
+        }
+      ],
+      "totalPrice": 15.99,
+      "status": "cancelled",
+      "paymentStatus": "paid",
+      "createdAt": "2025-12-16T15:26:00.749Z",
+      "id": 6
+    },
+    {
+      "userId": 4,
+      "userName": "jenny",
+      "userEmail": "jenny@gmail.com",
+      "items": [
+        {
+          "bookId": 11,
+          "title": "Heartlines",
+          "price": 12.5,
+          "quantity": 1
+        }
+      ],
+      "totalPrice": 12.5,
+      "status": "pending",
+      "paymentStatus": "paid",
+      "createdAt": "2025-12-17T07:46:08.645Z",
+      "id": 7
+    }
+  ]
+}
